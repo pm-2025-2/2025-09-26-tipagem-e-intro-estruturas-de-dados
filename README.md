@@ -1,0 +1,1 @@
+# 2025-09-26-tipagem-e-intro-estruturas-de-dados
