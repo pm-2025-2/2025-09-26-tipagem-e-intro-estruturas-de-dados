@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "2025-09-26-tipagem-e-intro-estruturas-de-dados", "2025-09-26-tipagem-e-intro-estruturas-de-dados.csproj", "{3EC52FA9-B15C-9891-B8F5-46A112A3E066}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3EC52FA9-B15C-9891-B8F5-46A112A3E066}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3EC52FA9-B15C-9891-B8F5-46A112A3E066}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3EC52FA9-B15C-9891-B8F5-46A112A3E066}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3EC52FA9-B15C-9891-B8F5-46A112A3E066}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D25532EA-7331-41AC-BB7E-487CDA1CA0BF}
+	EndGlobalSection
+EndGlobal
